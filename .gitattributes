@@ -1,0 +1,6 @@
+index.html linguist-generated=true
+site/index.html linguist-generated=true
+*.sql linguist-detectable=true
+
+# app.js has long lines, so GitHub would mistake it for a minified file and hide JavaScript from the Languages bar
+site/app.js linguist-generated=false
