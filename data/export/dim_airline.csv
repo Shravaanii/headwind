@@ -1,0 +1,15 @@
+airline_id,airline_name,airline_group,business_model,notes
+1,IndiGo,IndiGo,low_cost,Largest domestic airline
+2,Air India Group,Air India Group,full_service,Reported as one group from late 2024 (Air India + Vistara + Air India Express/AIX Connect)
+3,Air India,Air India Group,full_service,Reported separately before the merger
+4,Vistara,Air India Group,full_service,Merged into Air India Nov 2024
+5,AIX Connect,Air India Group,low_cost,Formerly AirAsia India; merged into Air India Express Oct 2024
+6,Akasa Air,Akasa Air,low_cost,Started Aug 2022
+7,SpiceJet,SpiceJet,low_cost,
+8,Alliance Air,Alliance Air,regional,Government-owned regional airline
+9,Star Air,Star Air,regional,
+10,Fly91,Fly91,regional,Started Mar 2024
+11,Indiaone Air,Indiaone Air,regional,
+12,Fly Big,Fly Big,regional,Suspended scheduled operations Oct 2025
+13,Go First,Go First,low_cost,Stopped flying May 2023
+14,Zooom,Zooom,regional,Small regional airline; tiny volumes

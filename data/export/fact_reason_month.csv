@@ -1,0 +1,622 @@
+month_date,reason_type,reason,share_pct,source_file
+2023-01-01,cancellation,Technical,4.8,2023-01.pdf
+2023-01-01,cancellation,Misc,2.3,2023-01.pdf
+2023-01-01,cancellation,Commercial,5.8,2023-01.pdf
+2023-01-01,cancellation,Operational,0.6,2023-01.pdf
+2023-01-01,cancellation,Weather,86.5,2023-01.pdf
+2023-01-01,complaint,Catering,0.2,2023-01.pdf
+2023-01-01,complaint,Refund,23.7,2023-01.pdf
+2023-01-01,complaint,Disability,0.0,2023-01.pdf
+2023-01-01,complaint,Others,8.9,2023-01.pdf
+2023-01-01,complaint,Staff Behaviour,8.9,2023-01.pdf
+2023-01-01,complaint,Flight Problem,27.3,2023-01.pdf
+2023-01-01,complaint,Fare,0.5,2023-01.pdf
+2023-01-01,complaint,Customer Service,10.0,2023-01.pdf
+2023-01-01,complaint,Baggage,20.6,2023-01.pdf
+2023-01-01,delay,Airport,2.0,2023-01.pdf
+2023-01-01,delay,Wx,7.0,2023-01.pdf
+2023-01-01,delay,ATC,11.0,2023-01.pdf
+2023-01-01,delay,Misc,1.0,2023-01.pdf
+2023-01-01,delay,Pax,2.0,2023-01.pdf
+2023-01-01,delay,Ramp,1.0,2023-01.pdf
+2023-01-01,delay,Tech,2.0,2023-01.pdf
+2023-01-01,delay,Reactionary,67.0,2023-01.pdf
+2023-01-01,delay,Ops,7.0,2023-01.pdf
+2023-02-01,cancellation,Misc,7.8,2023-02.pdf
+2023-02-01,cancellation,Technical,27.0,2023-02.pdf
+2023-02-01,cancellation,Weather,43.1,2023-02.pdf
+2023-02-01,cancellation,Commercial,0.5,2023-02.pdf
+2023-02-01,cancellation,Operational,21.6,2023-02.pdf
+2023-02-01,complaint,Refund,12.0,2023-02.pdf
+2023-02-01,complaint,Baggage,26.2,2023-02.pdf
+2023-02-01,complaint,Fare,0.3,2023-02.pdf
+2023-02-01,complaint,Flight Problem,28.4,2023-02.pdf
+2023-02-01,complaint,Staff Behaviour,3.9,2023-02.pdf
+2023-02-01,complaint,Others,17.3,2023-02.pdf
+2023-02-01,complaint,Customer Service,8.1,2023-02.pdf
+2023-02-01,complaint,Catering,3.3,2023-02.pdf
+2023-02-01,complaint,Disability,0.6,2023-02.pdf
+2023-02-01,delay,Airport,3.0,2023-02.pdf
+2023-02-01,delay,Wx,3.0,2023-02.pdf
+2023-02-01,delay,ATC,9.0,2023-02.pdf
+2023-02-01,delay,Misc,1.0,2023-02.pdf
+2023-02-01,delay,Pax,2.0,2023-02.pdf
+2023-02-01,delay,Ramp,2.0,2023-02.pdf
+2023-02-01,delay,Reactionary,69.0,2023-02.pdf
+2023-02-01,delay,Tech,3.0,2023-02.pdf
+2023-02-01,delay,Ops,8.0,2023-02.pdf
+2023-03-01,cancellation,Misc,10.3,2023-03.pdf
+2023-03-01,cancellation,Weather,22.2,2023-03.pdf
+2023-03-01,cancellation,Technical,53.6,2023-03.pdf
+2023-03-01,cancellation,Commercial,2.3,2023-03.pdf
+2023-03-01,cancellation,Operational,11.5,2023-03.pdf
+2023-03-01,complaint,Staff Behaviour,4.0,2023-03.pdf
+2023-03-01,complaint,Catering,4.3,2023-03.pdf
+2023-03-01,complaint,Refund,11.5,2023-03.pdf
+2023-03-01,complaint,Fare,0.6,2023-03.pdf
+2023-03-01,complaint,Others,11.5,2023-03.pdf
+2023-03-01,complaint,Disability,0.3,2023-03.pdf
+2023-03-01,complaint,Baggage,22.2,2023-03.pdf
+2023-03-01,complaint,Flight Problem,38.6,2023-03.pdf
+2023-03-01,complaint,Customer Service,6.9,2023-03.pdf
+2023-03-01,delay,Airport,3.0,2023-03.pdf
+2023-03-01,delay,Wx,2.0,2023-03.pdf
+2023-03-01,delay,ATC,7.0,2023-03.pdf
+2023-03-01,delay,Misc,0.0,2023-03.pdf
+2023-03-01,delay,Pax,3.0,2023-03.pdf
+2023-03-01,delay,Reactionary,72.0,2023-03.pdf
+2023-03-01,delay,Ramp,1.0,2023-03.pdf
+2023-03-01,delay,Tech,5.0,2023-03.pdf
+2023-03-01,delay,Ops,7.0,2023-03.pdf
+2023-04-01,cancellation,Weather,13.5,2023-04.pdf
+2023-04-01,cancellation,Misc,4.3,2023-04.pdf
+2023-04-01,cancellation,Technical,36.1,2023-04.pdf
+2023-04-01,cancellation,Commercial,2.6,2023-04.pdf
+2023-04-01,cancellation,Operational,43.5,2023-04.pdf
+2023-04-01,complaint,Refund,11.7,2023-04.pdf
+2023-04-01,complaint,Flight Problem,33.6,2023-04.pdf
+2023-04-01,complaint,Catering,0.8,2023-04.pdf
+2023-04-01,complaint,Baggage,16.9,2023-04.pdf
+2023-04-01,complaint,Fare,0.3,2023-04.pdf
+2023-04-01,complaint,Disability,0.3,2023-04.pdf
+2023-04-01,complaint,Others,27.2,2023-04.pdf
+2023-04-01,complaint,Staff Behaviour,2.5,2023-04.pdf
+2023-04-01,complaint,Customer Service,6.7,2023-04.pdf
+2023-04-01,delay,Airport,2.0,2023-04.pdf
+2023-04-01,delay,Wx,2.0,2023-04.pdf
+2023-04-01,delay,ATC,6.0,2023-04.pdf
+2023-04-01,delay,Misc,0.0,2023-04.pdf
+2023-04-01,delay,Reactionary,74.0,2023-04.pdf
+2023-04-01,delay,Pax,3.0,2023-04.pdf
+2023-04-01,delay,Ramp,1.0,2023-04.pdf
+2023-04-01,delay,Tech,5.0,2023-04.pdf
+2023-04-01,delay,Ops,7.0,2023-04.pdf
+2023-05-01,cancellation,Misc,21.6,2023-05.pdf
+2023-05-01,cancellation,Weather,18.5,2023-05.pdf
+2023-05-01,cancellation,Technical,55.8,2023-05.pdf
+2023-05-01,cancellation,Operational,3.9,2023-05.pdf
+2023-05-01,cancellation,Commercial,0.3,2023-05.pdf
+2023-05-01,complaint,Disability,0.2,2023-05.pdf
+2023-05-01,complaint,Flight Problem,25.7,2023-05.pdf
+2023-05-01,complaint,Others,9.7,2023-05.pdf
+2023-05-01,complaint,Catering,0.4,2023-05.pdf
+2023-05-01,complaint,Refund,46.4,2023-05.pdf
+2023-05-01,complaint,Baggage,11.3,2023-05.pdf
+2023-05-01,complaint,Staff Behaviour,1.1,2023-05.pdf
+2023-05-01,complaint,Fare,0.2,2023-05.pdf
+2023-05-01,complaint,Customer Service,5.0,2023-05.pdf
+2023-05-01,delay,Airport,3.0,2023-05.pdf
+2023-05-01,delay,Wx,3.0,2023-05.pdf
+2023-05-01,delay,ATC,6.0,2023-05.pdf
+2023-05-01,delay,Misc,0.0,2023-05.pdf
+2023-05-01,delay,Reactionary,71.0,2023-05.pdf
+2023-05-01,delay,Pax,4.0,2023-05.pdf
+2023-05-01,delay,Ramp,2.0,2023-05.pdf
+2023-05-01,delay,Tech,6.0,2023-05.pdf
+2023-05-01,delay,Ops,5.0,2023-05.pdf
+2023-06-01,cancellation,Misc,14.4,2023-06.pdf
+2023-06-01,cancellation,Technical,30.8,2023-06.pdf
+2023-06-01,cancellation,Weather,42.0,2023-06.pdf
+2023-06-01,cancellation,Commercial,2.6,2023-06.pdf
+2023-06-01,cancellation,Operational,10.1,2023-06.pdf
+2023-06-01,complaint,Disability,0.6,2023-06.pdf
+2023-06-01,complaint,Flight Problem,49.7,2023-06.pdf
+2023-06-01,complaint,Baggage,18.0,2023-06.pdf
+2023-06-01,complaint,Staff Behaviour,2.0,2023-06.pdf
+2023-06-01,complaint,Refund,10.2,2023-06.pdf
+2023-06-01,complaint,Fare,0.6,2023-06.pdf
+2023-06-01,complaint,Catering,1.2,2023-06.pdf
+2023-06-01,complaint,Others,11.0,2023-06.pdf
+2023-06-01,complaint,Customer Service,6.7,2023-06.pdf
+2023-06-01,delay,Airport,3.0,2023-06.pdf
+2023-06-01,delay,Wx,4.0,2023-06.pdf
+2023-06-01,delay,ATC,7.0,2023-06.pdf
+2023-06-01,delay,Misc,0.0,2023-06.pdf
+2023-06-01,delay,Pax,3.0,2023-06.pdf
+2023-06-01,delay,Reactionary,68.0,2023-06.pdf
+2023-06-01,delay,Ramp,2.0,2023-06.pdf
+2023-06-01,delay,Tech,5.0,2023-06.pdf
+2023-06-01,delay,Ops,8.0,2023-06.pdf
+2023-07-01,cancellation,Misc,6.1,2023-07.pdf
+2023-07-01,cancellation,Weather,35.3,2023-07.pdf
+2023-07-01,cancellation,Technical,50.1,2023-07.pdf
+2023-07-01,cancellation,Operational,8.0,2023-07.pdf
+2023-07-01,cancellation,Commercial,0.5,2023-07.pdf
+2023-07-01,complaint,Others,9.7,2023-07.pdf
+2023-07-01,complaint,Flight Problem,40.7,2023-07.pdf
+2023-07-01,complaint,Refund,15.5,2023-07.pdf
+2023-07-01,complaint,Fare,0.3,2023-07.pdf
+2023-07-01,complaint,Staff Behaviour,3.7,2023-07.pdf
+2023-07-01,complaint,Baggage,22.1,2023-07.pdf
+2023-07-01,complaint,Catering,0.6,2023-07.pdf
+2023-07-01,complaint,Disability,0.9,2023-07.pdf
+2023-07-01,complaint,Customer Service,6.6,2023-07.pdf
+2023-07-01,delay,Airport,2.0,2023-07.pdf
+2023-07-01,delay,Wx,9.0,2023-07.pdf
+2023-07-01,delay,ATC,9.0,2023-07.pdf
+2023-07-01,delay,Misc,0.0,2023-07.pdf
+2023-07-01,delay,Pax,2.0,2023-07.pdf
+2023-07-01,delay,Ramp,1.0,2023-07.pdf
+2023-07-01,delay,Tech,4.0,2023-07.pdf
+2023-07-01,delay,Reactionary,65.0,2023-07.pdf
+2023-07-01,delay,Ops,8.0,2023-07.pdf
+2023-08-01,cancellation,Misc,16.2,2023-08.pdf
+2023-08-01,cancellation,Weather,23.3,2023-08.pdf
+2023-08-01,cancellation,Technical,50.1,2023-08.pdf
+2023-08-01,cancellation,Commercial,0.2,2023-08.pdf
+2023-08-01,cancellation,Operational,10.3,2023-08.pdf
+2023-08-01,complaint,Disability,1.0,2023-08.pdf
+2023-08-01,complaint,Fare,0.3,2023-08.pdf
+2023-08-01,complaint,Refund,16.0,2023-08.pdf
+2023-08-01,complaint,Flight Problem,41.3,2023-08.pdf
+2023-08-01,complaint,Catering,0.3,2023-08.pdf
+2023-08-01,complaint,Baggage,18.4,2023-08.pdf
+2023-08-01,complaint,Staff Behaviour,2.4,2023-08.pdf
+2023-08-01,complaint,Others,14.2,2023-08.pdf
+2023-08-01,complaint,Customer Service,5.9,2023-08.pdf
+2023-08-01,delay,Airport,3.0,2023-08.pdf
+2023-08-01,delay,Wx,3.0,2023-08.pdf
+2023-08-01,delay,ATC,13.0,2023-08.pdf
+2023-08-01,delay,Misc,2.0,2023-08.pdf
+2023-08-01,delay,Pax,3.0,2023-08.pdf
+2023-08-01,delay,Ramp,1.0,2023-08.pdf
+2023-08-01,delay,Reactionary,62.0,2023-08.pdf
+2023-08-01,delay,Tech,4.0,2023-08.pdf
+2023-08-01,delay,Ops,9.0,2023-08.pdf
+2023-09-01,cancellation,Technical,22.3,2023-09.pdf
+2023-09-01,cancellation,Misc,42.3,2023-09.pdf
+2023-09-01,cancellation,Commercial,1.3,2023-09.pdf
+2023-09-01,cancellation,Weather,21.0,2023-09.pdf
+2023-09-01,cancellation,Operational,13.1,2023-09.pdf
+2023-09-01,complaint,Disability,1.2,2023-09.pdf
+2023-09-01,complaint,Staff Behaviour,4.9,2023-09.pdf
+2023-09-01,complaint,Fare,0.4,2023-09.pdf
+2023-09-01,complaint,Catering,1.2,2023-09.pdf
+2023-09-01,complaint,Others,4.9,2023-09.pdf
+2023-09-01,complaint,Flight Problem,41.9,2023-09.pdf
+2023-09-01,complaint,Refund,15.4,2023-09.pdf
+2023-09-01,complaint,Baggage,19.9,2023-09.pdf
+2023-09-01,complaint,Customer Service,10.2,2023-09.pdf
+2023-09-01,delay,Airport,3.0,2023-09.pdf
+2023-09-01,delay,Wx,4.0,2023-09.pdf
+2023-09-01,delay,ATC,13.0,2023-09.pdf
+2023-09-01,delay,Misc,0.0,2023-09.pdf
+2023-09-01,delay,Pax,2.0,2023-09.pdf
+2023-09-01,delay,Ramp,1.0,2023-09.pdf
+2023-09-01,delay,Reactionary,67.0,2023-09.pdf
+2023-09-01,delay,Tech,3.0,2023-09.pdf
+2023-09-01,delay,Ops,7.0,2023-09.pdf
+2024-06-01,cancellation,Technical,25.9,2024-06.pdf
+2024-06-01,cancellation,Misc,40.1,2024-06.pdf
+2024-06-01,cancellation,Commercial,1.6,2024-06.pdf
+2024-06-01,cancellation,Weather,9.5,2024-06.pdf
+2024-06-01,cancellation,Operational,22.9,2024-06.pdf
+2024-06-01,complaint,Catering,2.8,2024-06.pdf
+2024-06-01,complaint,Baggage,21.8,2024-06.pdf
+2024-06-01,complaint,Customer Service,7.3,2024-06.pdf
+2024-06-01,complaint,Others,10.4,2024-06.pdf
+2024-06-01,complaint,Disability,0.3,2024-06.pdf
+2024-06-01,complaint,Fare,0.5,2024-06.pdf
+2024-06-01,complaint,Flight Problem,42.1,2024-06.pdf
+2024-06-01,complaint,Refund,8.0,2024-06.pdf
+2024-06-01,complaint,Staff Behaviour,6.9,2024-06.pdf
+2024-06-01,delay,Airport,2.0,2024-06.pdf
+2024-06-01,delay,Wx,2.0,2024-06.pdf
+2024-06-01,delay,ATC,8.0,2024-06.pdf
+2024-06-01,delay,Reactionary,71.0,2024-06.pdf
+2024-06-01,delay,Misc,1.0,2024-06.pdf
+2024-06-01,delay,Pax,3.0,2024-06.pdf
+2024-06-01,delay,Ramp,1.0,2024-06.pdf
+2024-06-01,delay,Tech,4.0,2024-06.pdf
+2024-06-01,delay,Ops,8.0,2024-06.pdf
+2024-07-01,cancellation,Technical,17.2,2024-07.pdf
+2024-07-01,cancellation,Commercial,0.3,2024-07.pdf
+2024-07-01,cancellation,Misc,46.1,2024-07.pdf
+2024-07-01,cancellation,Operational,8.0,2024-07.pdf
+2024-07-01,cancellation,Weather,28.3,2024-07.pdf
+2024-07-01,complaint,Fare,0.3,2024-07.pdf
+2024-07-01,complaint,Catering,0.7,2024-07.pdf
+2024-07-01,complaint,Refund,13.0,2024-07.pdf
+2024-07-01,complaint,Flight Problem,38.6,2024-07.pdf
+2024-07-01,complaint,Disability,0.1,2024-07.pdf
+2024-07-01,complaint,Others,14.9,2024-07.pdf
+2024-07-01,complaint,Baggage,21.5,2024-07.pdf
+2024-07-01,complaint,Staff Behaviour,4.6,2024-07.pdf
+2024-07-01,complaint,Customer Service,6.3,2024-07.pdf
+2024-07-01,delay,Airport,2.0,2024-07.pdf
+2024-07-01,delay,Wx,5.0,2024-07.pdf
+2024-07-01,delay,ATC,10.0,2024-07.pdf
+2024-07-01,delay,Misc,1.0,2024-07.pdf
+2024-07-01,delay,Pax,3.0,2024-07.pdf
+2024-07-01,delay,Reactionary,68.0,2024-07.pdf
+2024-07-01,delay,Ramp,1.0,2024-07.pdf
+2024-07-01,delay,Tech,3.0,2024-07.pdf
+2024-07-01,delay,Ops,7.0,2024-07.pdf
+2024-08-01,cancellation,Misc,19.9,2024-08.pdf
+2024-08-01,cancellation,Technical,45.1,2024-08.pdf
+2024-08-01,cancellation,Weather,22.2,2024-08.pdf
+2024-08-01,cancellation,Commercial,0.6,2024-08.pdf
+2024-08-01,cancellation,Operational,12.1,2024-08.pdf
+2024-08-01,complaint,Catering,1.3,2024-08.pdf
+2024-08-01,complaint,Disability,0.1,2024-08.pdf
+2024-08-01,complaint,Fare,0.7,2024-08.pdf
+2024-08-01,complaint,Baggage,17.9,2024-08.pdf
+2024-08-01,complaint,Others,13.5,2024-08.pdf
+2024-08-01,complaint,Staff Behaviour,5.4,2024-08.pdf
+2024-08-01,complaint,Refund,10.7,2024-08.pdf
+2024-08-01,complaint,Flight Problem,43.1,2024-08.pdf
+2024-08-01,complaint,Customer Service,7.4,2024-08.pdf
+2024-08-01,delay,Airport,2.0,2024-08.pdf
+2024-08-01,delay,Wx,2.0,2024-08.pdf
+2024-08-01,delay,ATC,11.0,2024-08.pdf
+2024-08-01,delay,Misc,1.0,2024-08.pdf
+2024-08-01,delay,Reactionary,68.0,2024-08.pdf
+2024-08-01,delay,Pax,4.0,2024-08.pdf
+2024-08-01,delay,Ramp,2.0,2024-08.pdf
+2024-08-01,delay,Tech,3.0,2024-08.pdf
+2024-08-01,delay,Ops,7.0,2024-08.pdf
+2024-09-01,cancellation,Misc,27.9,2024-09.pdf
+2024-09-01,cancellation,Technical,41.6,2024-09.pdf
+2024-09-01,cancellation,Weather,17.8,2024-09.pdf
+2024-09-01,cancellation,Commercial,0.8,2024-09.pdf
+2024-09-01,cancellation,Operational,11.9,2024-09.pdf
+2024-09-01,complaint,Refund,10.3,2024-09.pdf
+2024-09-01,complaint,Disability,0.4,2024-09.pdf
+2024-09-01,complaint,Flight Problem,40.7,2024-09.pdf
+2024-09-01,complaint,Fare,0.4,2024-09.pdf
+2024-09-01,complaint,Customer Service,9.4,2024-09.pdf
+2024-09-01,complaint,Others,11.1,2024-09.pdf
+2024-09-01,complaint,Baggage,19.2,2024-09.pdf
+2024-09-01,complaint,Staff Behaviour,6.3,2024-09.pdf
+2024-09-01,complaint,Catering,2.2,2024-09.pdf
+2024-09-01,delay,Airport,3.0,2024-09.pdf
+2024-09-01,delay,Wx,3.0,2024-09.pdf
+2024-09-01,delay,ATC,10.0,2024-09.pdf
+2024-09-01,delay,Misc,1.0,2024-09.pdf
+2024-09-01,delay,Pax,3.0,2024-09.pdf
+2024-09-01,delay,Reactionary,69.0,2024-09.pdf
+2024-09-01,delay,Ramp,1.0,2024-09.pdf
+2024-09-01,delay,Tech,3.0,2024-09.pdf
+2024-09-01,delay,Ops,7.0,2024-09.pdf
+2024-10-01,cancellation,Technical,24.9,2024-10.pdf
+2024-10-01,cancellation,Misc,40.6,2024-10.pdf
+2024-10-01,cancellation,Commercial,2.7,2024-10.pdf
+2024-10-01,cancellation,Weather,15.8,2024-10.pdf
+2024-10-01,cancellation,Operational,16.1,2024-10.pdf
+2024-10-01,complaint,Disability,0.2,2024-10.pdf
+2024-10-01,complaint,Staff Behaviour,3.4,2024-10.pdf
+2024-10-01,complaint,Baggage,23.3,2024-10.pdf
+2024-10-01,complaint,Refund,12.7,2024-10.pdf
+2024-10-01,complaint,Catering,2.5,2024-10.pdf
+2024-10-01,complaint,Fare,0.2,2024-10.pdf
+2024-10-01,complaint,Others,11.1,2024-10.pdf
+2024-10-01,complaint,Customer Service,10.6,2024-10.pdf
+2024-10-01,complaint,Flight Problem,36.2,2024-10.pdf
+2024-10-01,delay,Airport,3.0,2024-10.pdf
+2024-10-01,delay,Wx,1.0,2024-10.pdf
+2024-10-01,delay,ATC,12.0,2024-10.pdf
+2024-10-01,delay,Misc,2.0,2024-10.pdf
+2024-10-01,delay,Reactionary,68.0,2024-10.pdf
+2024-10-01,delay,Pax,4.0,2024-10.pdf
+2024-10-01,delay,Ramp,1.0,2024-10.pdf
+2024-10-01,delay,Tech,3.0,2024-10.pdf
+2024-10-01,delay,Ops,6.0,2024-10.pdf
+2024-11-01,cancellation,Technical,13.3,2024-11.pdf
+2024-11-01,cancellation,Commercial,0.8,2024-11.pdf
+2024-11-01,cancellation,Misc,29.5,2024-11.pdf
+2024-11-01,cancellation,Weather,33.4,2024-11.pdf
+2024-11-01,cancellation,Operational,23.0,2024-11.pdf
+2024-11-01,complaint,Catering,1.1,2024-11.pdf
+2024-11-01,complaint,Customer Service,10.4,2024-11.pdf
+2024-11-01,complaint,Others,9.3,2024-11.pdf
+2024-11-01,complaint,Disability,0.2,2024-11.pdf
+2024-11-01,complaint,Staff Behaviour,5.3,2024-11.pdf
+2024-11-01,complaint,Refund,13.8,2024-11.pdf
+2024-11-01,complaint,Fare,0.3,2024-11.pdf
+2024-11-01,complaint,Baggage,25.3,2024-11.pdf
+2024-11-01,complaint,Flight Problem,34.3,2024-11.pdf
+2024-11-01,delay,Airport,2.0,2024-11.pdf
+2024-11-01,delay,Wx,2.0,2024-11.pdf
+2024-11-01,delay,ATC,12.0,2024-11.pdf
+2024-11-01,delay,Misc,1.0,2024-11.pdf
+2024-11-01,delay,Reactionary,66.0,2024-11.pdf
+2024-11-01,delay,Pax,4.0,2024-11.pdf
+2024-11-01,delay,Ramp,2.0,2024-11.pdf
+2024-11-01,delay,Tech,3.0,2024-11.pdf
+2024-11-01,delay,Ops,8.0,2024-11.pdf
+2025-02-01,cancellation,Misc,5.9,2025-02.pdf
+2025-02-01,cancellation,Weather,21.6,2025-02.pdf
+2025-02-01,cancellation,Technical,42.4,2025-02.pdf
+2025-02-01,cancellation,Commercial,0.3,2025-02.pdf
+2025-02-01,cancellation,Operational,29.8,2025-02.pdf
+2025-02-01,complaint,Fare,2.9,2025-02.pdf
+2025-02-01,complaint,Catering,0.5,2025-02.pdf
+2025-02-01,complaint,Disability,0.2,2025-02.pdf
+2025-02-01,complaint,Flight Problem,41.8,2025-02.pdf
+2025-02-01,complaint,Others,6.6,2025-02.pdf
+2025-02-01,complaint,Baggage,18.3,2025-02.pdf
+2025-02-01,complaint,Customer Service,5.0,2025-02.pdf
+2025-02-01,complaint,Refund,21.2,2025-02.pdf
+2025-02-01,complaint,Staff Behaviour,3.5,2025-02.pdf
+2025-02-01,delay,Airport,2.0,2025-02.pdf
+2025-02-01,delay,Wx,3.0,2025-02.pdf
+2025-02-01,delay,ATC,9.0,2025-02.pdf
+2025-02-01,delay,Misc,2.0,2025-02.pdf
+2025-02-01,delay,Reactionary,71.0,2025-02.pdf
+2025-02-01,delay,Pax,4.0,2025-02.pdf
+2025-02-01,delay,Ramp,1.0,2025-02.pdf
+2025-02-01,delay,Tech,3.0,2025-02.pdf
+2025-02-01,delay,Ops,5.0,2025-02.pdf
+2025-06-01,cancellation,Misc,15.6,2025-06.pdf
+2025-06-01,cancellation,Technical,36.6,2025-06.pdf
+2025-06-01,cancellation,Weather,22.4,2025-06.pdf
+2025-06-01,cancellation,Commercial,0.5,2025-06.pdf
+2025-06-01,cancellation,Operational,25.0,2025-06.pdf
+2025-06-01,complaint,Catering,0.3,2025-06.pdf
+2025-06-01,complaint,Baggage,16.4,2025-06.pdf
+2025-06-01,complaint,Fare,0.8,2025-06.pdf
+2025-06-01,complaint,Flight Problem,42.1,2025-06.pdf
+2025-06-01,complaint,Customer Service,8.7,2025-06.pdf
+2025-06-01,complaint,Refund,17.7,2025-06.pdf
+2025-06-01,complaint,Disability,0.3,2025-06.pdf
+2025-06-01,complaint,Staff Behaviour,4.5,2025-06.pdf
+2025-06-01,complaint,Others,9.2,2025-06.pdf
+2025-06-01,delay,Airport,2.0,2025-06.pdf
+2025-06-01,delay,Wx,3.0,2025-06.pdf
+2025-06-01,delay,ATC,10.0,2025-06.pdf
+2025-06-01,delay,Misc,1.0,2025-06.pdf
+2025-06-01,delay,Reactionary,67.0,2025-06.pdf
+2025-06-01,delay,Pax,3.0,2025-06.pdf
+2025-06-01,delay,Ramp,1.0,2025-06.pdf
+2025-06-01,delay,Tech,6.0,2025-06.pdf
+2025-06-01,delay,Ops,7.0,2025-06.pdf
+2025-07-01,cancellation,Misc,8.7,2025-07.pdf
+2025-07-01,cancellation,Technical,29.0,2025-07.pdf
+2025-07-01,cancellation,Commercial,0.3,2025-07.pdf
+2025-07-01,cancellation,Weather,44.5,2025-07.pdf
+2025-07-01,cancellation,Operational,17.5,2025-07.pdf
+2025-07-01,complaint,Fare,6.0,2025-07.pdf
+2025-07-01,complaint,Flight Problem,30.3,2025-07.pdf
+2025-07-01,complaint,Staff Behaviour,2.2,2025-07.pdf
+2025-07-01,complaint,Catering,0.6,2025-07.pdf
+2025-07-01,complaint,Customer Service,10.9,2025-07.pdf
+2025-07-01,complaint,Others,11.7,2025-07.pdf
+2025-07-01,complaint,Refund,19.5,2025-07.pdf
+2025-07-01,complaint,Baggage,18.3,2025-07.pdf
+2025-07-01,complaint,Disability,0.4,2025-07.pdf
+2025-07-01,delay,Airport,2.0,2025-07.pdf
+2025-07-01,delay,Wx,5.0,2025-07.pdf
+2025-07-01,delay,ATC,10.0,2025-07.pdf
+2025-07-01,delay,Misc,1.0,2025-07.pdf
+2025-07-01,delay,Reactionary,62.0,2025-07.pdf
+2025-07-01,delay,Pax,3.0,2025-07.pdf
+2025-07-01,delay,Ramp,1.0,2025-07.pdf
+2025-07-01,delay,Tech,7.0,2025-07.pdf
+2025-07-01,delay,Ops,9.0,2025-07.pdf
+2025-10-01,cancellation,Misc,24.6,2025-10.pdf
+2025-10-01,cancellation,Technical,38.7,2025-10.pdf
+2025-10-01,cancellation,Weather,17.7,2025-10.pdf
+2025-10-01,cancellation,Commercial,3.6,2025-10.pdf
+2025-10-01,cancellation,Operational,15.4,2025-10.pdf
+2025-10-01,complaint,Catering,0.5,2025-10.pdf
+2025-10-01,complaint,Fare,1.0,2025-10.pdf
+2025-10-01,complaint,Staff Behaviour,2.0,2025-10.pdf
+2025-10-01,complaint,Disability,0.2,2025-10.pdf
+2025-10-01,complaint,Customer Service,4.0,2025-10.pdf
+2025-10-01,complaint,Refund,16.3,2025-10.pdf
+2025-10-01,complaint,Others,11.6,2025-10.pdf
+2025-10-01,complaint,Flight Problem,45.6,2025-10.pdf
+2025-10-01,complaint,Baggage,18.9,2025-10.pdf
+2025-10-01,delay,Airport,4.0,2025-10.pdf
+2025-10-01,delay,Wx,2.0,2025-10.pdf
+2025-10-01,delay,ATC,12.0,2025-10.pdf
+2025-10-01,delay,Misc,4.0,2025-10.pdf
+2025-10-01,delay,Pax,3.0,2025-10.pdf
+2025-10-01,delay,Ramp,1.0,2025-10.pdf
+2025-10-01,delay,Reactionary,63.0,2025-10.pdf
+2025-10-01,delay,Tech,5.0,2025-10.pdf
+2025-10-01,delay,Ops,6.0,2025-10.pdf
+2025-11-01,cancellation,Technical,18.7,2025-11.pdf
+2025-11-01,cancellation,Commercial,0.4,2025-11.pdf
+2025-11-01,cancellation,Misc,62.0,2025-11.pdf
+2025-11-01,cancellation,Weather,2.4,2025-11.pdf
+2025-11-01,cancellation,Operational,16.5,2025-11.pdf
+2025-11-01,complaint,Customer Service,6.0,2025-11.pdf
+2025-11-01,complaint,Disability,0.0,2025-11.pdf
+2025-11-01,complaint,Others,8.8,2025-11.pdf
+2025-11-01,complaint,Baggage,17.9,2025-11.pdf
+2025-11-01,complaint,Catering,0.3,2025-11.pdf
+2025-11-01,complaint,Fare,1.2,2025-11.pdf
+2025-11-01,complaint,Refund,12.5,2025-11.pdf
+2025-11-01,complaint,Flight Problem,50.6,2025-11.pdf
+2025-11-01,complaint,Staff Behaviour,2.7,2025-11.pdf
+2025-11-01,delay,Airport,1.0,2025-11.pdf
+2025-11-01,delay,Wx,1.0,2025-11.pdf
+2025-11-01,delay,ATC,11.0,2025-11.pdf
+2025-11-01,delay,Misc,2.0,2025-11.pdf
+2025-11-01,delay,Reactionary,67.0,2025-11.pdf
+2025-11-01,delay,Pax,3.0,2025-11.pdf
+2025-11-01,delay,Ramp,1.0,2025-11.pdf
+2025-11-01,delay,Tech,3.0,2025-11.pdf
+2025-11-01,delay,Ops,11.0,2025-11.pdf
+2025-12-01,cancellation,Technical,2.3,2025-12.pdf
+2025-12-01,cancellation,Misc,2.2,2025-12.pdf
+2025-12-01,cancellation,Commercial,0.1,2025-12.pdf
+2025-12-01,cancellation,Weather,31.6,2025-12.pdf
+2025-12-01,cancellation,Operational,63.9,2025-12.pdf
+2025-12-01,complaint,Disability,0.0,2025-12.pdf
+2025-12-01,complaint,Flight Problem,60.2,2025-12.pdf
+2025-12-01,complaint,Catering,0.1,2025-12.pdf
+2025-12-01,complaint,Others,1.6,2025-12.pdf
+2025-12-01,complaint,Fare,0.2,2025-12.pdf
+2025-12-01,complaint,Customer Service,2.1,2025-12.pdf
+2025-12-01,complaint,Refund,7.5,2025-12.pdf
+2025-12-01,complaint,Staff Behaviour,0.2,2025-12.pdf
+2025-12-01,complaint,Baggage,28.1,2025-12.pdf
+2025-12-01,delay,Airport,1.0,2025-12.pdf
+2025-12-01,delay,Wx,6.0,2025-12.pdf
+2025-12-01,delay,ATC,10.0,2025-12.pdf
+2025-12-01,delay,Misc,1.0,2025-12.pdf
+2025-12-01,delay,Reactionary,64.0,2025-12.pdf
+2025-12-01,delay,Pax,2.0,2025-12.pdf
+2025-12-01,delay,Ramp,1.0,2025-12.pdf
+2025-12-01,delay,Tech,2.0,2025-12.pdf
+2025-12-01,delay,Ops,13.0,2025-12.pdf
+2026-02-01,cancellation,Misc,9.2,2026-02.pdf
+2026-02-01,cancellation,Weather,18.1,2026-02.pdf
+2026-02-01,cancellation,Technical,38.7,2026-02.pdf
+2026-02-01,cancellation,Commercial,0.6,2026-02.pdf
+2026-02-01,cancellation,Operational,33.3,2026-02.pdf
+2026-02-01,complaint,Refund,8.9,2026-02.pdf
+2026-02-01,complaint,Customer Service,3.5,2026-02.pdf
+2026-02-01,complaint,Catering,0.3,2026-02.pdf
+2026-02-01,complaint,Fare,0.4,2026-02.pdf
+2026-02-01,complaint,Disability,0.3,2026-02.pdf
+2026-02-01,complaint,Staff Behaviour,1.1,2026-02.pdf
+2026-02-01,complaint,Flight Problem,16.6,2026-02.pdf
+2026-02-01,complaint,Others,10.6,2026-02.pdf
+2026-02-01,complaint,Baggage,58.4,2026-02.pdf
+2026-02-01,delay,Airport,3.0,2026-02.pdf
+2026-02-01,delay,Wx,1.0,2026-02.pdf
+2026-02-01,delay,ATC,10.0,2026-02.pdf
+2026-02-01,delay,Misc,1.0,2026-02.pdf
+2026-02-01,delay,Reactionary,69.0,2026-02.pdf
+2026-02-01,delay,Pax,3.0,2026-02.pdf
+2026-02-01,delay,Ramp,1.0,2026-02.pdf
+2026-02-01,delay,Tech,3.0,2026-02.pdf
+2026-02-01,delay,Ops,9.0,2026-02.pdf
+2026-05-01,cancellation,Misc,11.6,2026-05.pdf
+2026-05-01,cancellation,Weather,15.3,2026-05.pdf
+2026-05-01,cancellation,Technical,45.1,2026-05.pdf
+2026-05-01,cancellation,Commercial,1.4,2026-05.pdf
+2026-05-01,cancellation,Operational,26.6,2026-05.pdf
+2026-05-01,complaint,Customer Service,6.2,2026-05.pdf
+2026-05-01,complaint,Fare,0.2,2026-05.pdf
+2026-05-01,complaint,Refund,19.0,2026-05.pdf
+2026-05-01,complaint,Staff Behaviour,1.1,2026-05.pdf
+2026-05-01,complaint,Disability,0.6,2026-05.pdf
+2026-05-01,complaint,Baggage,28.7,2026-05.pdf
+2026-05-01,complaint,Others,16.2,2026-05.pdf
+2026-05-01,complaint,Catering,1.6,2026-05.pdf
+2026-05-01,complaint,Flight Problem,26.4,2026-05.pdf
+2026-05-01,delay,Airport,3.0,2026-05.pdf
+2026-05-01,delay,Wx,2.0,2026-05.pdf
+2026-05-01,delay,ATC,9.0,2026-05.pdf
+2026-05-01,delay,Misc,1.0,2026-05.pdf
+2026-05-01,delay,Reactionary,71.0,2026-05.pdf
+2026-05-01,delay,Pax,3.0,2026-05.pdf
+2026-05-01,delay,Ramp,1.0,2026-05.pdf
+2026-05-01,delay,Tech,4.0,2026-05.pdf
+2026-05-01,delay,Ops,6.0,2026-05.pdf
+2026-06-01,cancellation,Misc,1.8,2026-06.pdf
+2026-06-01,cancellation,Weather,20.3,2026-06.pdf
+2026-06-01,cancellation,Technical,39.6,2026-06.pdf
+2026-06-01,cancellation,Commercial,2.1,2026-06.pdf
+2026-06-01,cancellation,Operational,36.3,2026-06.pdf
+2026-06-01,complaint,Catering,2.2,2026-06.pdf
+2026-06-01,complaint,Baggage,27.8,2026-06.pdf
+2026-06-01,complaint,Fare,0.3,2026-06.pdf
+2026-06-01,complaint,Disability,0.7,2026-06.pdf
+2026-06-01,complaint,Refund,19.7,2026-06.pdf
+2026-06-01,complaint,Flight Problem,24.3,2026-06.pdf
+2026-06-01,complaint,Others,18.3,2026-06.pdf
+2026-06-01,complaint,Staff Behaviour,1.3,2026-06.pdf
+2026-06-01,complaint,Customer Service,5.4,2026-06.pdf
+2026-06-01,delay,Airport,3.0,2026-06.pdf
+2026-06-01,delay,Wx,4.0,2026-06.pdf
+2026-06-01,delay,ATC,5.0,2026-06.pdf
+2026-06-01,delay,Misc,2.0,2026-06.pdf
+2026-06-01,delay,Reactionary,69.0,2026-06.pdf
+2026-06-01,delay,Pax,4.0,2026-06.pdf
+2026-06-01,delay,Ramp,1.0,2026-06.pdf
+2026-06-01,delay,Tech,6.0,2026-06.pdf
+2026-06-01,delay,Ops,6.0,2026-06.pdf
+2026-07-01,cancellation,Misc,9.4,2026-07.pdf
+2026-07-01,cancellation,Technical,39.9,2026-07.pdf
+2026-07-01,cancellation,Weather,22.7,2026-07.pdf
+2026-07-01,cancellation,Commercial,0.6,2026-07.pdf
+2026-07-01,cancellation,Operational,27.4,2026-07.pdf
+2026-07-01,complaint,Catering,2.6,2026-07.pdf
+2026-07-01,complaint,Refund,18.4,2026-07.pdf
+2026-07-01,complaint,Disability,0.3,2026-07.pdf
+2026-07-01,complaint,Fare,0.3,2026-07.pdf
+2026-07-01,complaint,Others,19.5,2026-07.pdf
+2026-07-01,complaint,Staff Behaviour,1.3,2026-07.pdf
+2026-07-01,complaint,Flight Problem,20.6,2026-07.pdf
+2026-07-01,complaint,Baggage,31.3,2026-07.pdf
+2026-07-01,complaint,Customer Service,5.8,2026-07.pdf
+2026-07-01,delay,Airport,2.0,2026-07.pdf
+2026-07-01,delay,Wx,6.0,2026-07.pdf
+2026-07-01,delay,ATC,7.0,2026-07.pdf
+2026-07-01,delay,Misc,3.0,2026-07.pdf
+2026-07-01,delay,Reactionary,65.0,2026-07.pdf
+2026-07-01,delay,Pax,3.0,2026-07.pdf
+2026-07-01,delay,Ramp,1.0,2026-07.pdf
+2026-07-01,delay,Tech,6.0,2026-07.pdf
+2026-07-01,delay,Ops,7.0,2026-07.pdf
+2026-08-01,cancellation,Misc,17.4,2026-08.pdf
+2026-08-01,cancellation,Weather,8.5,2026-08.pdf
+2026-08-01,cancellation,Technical,50.2,2026-08.pdf
+2026-08-01,cancellation,Commercial,3.5,2026-08.pdf
+2026-08-01,cancellation,Operational,20.4,2026-08.pdf
+2026-08-01,complaint,Disability,0.7,2026-08.pdf
+2026-08-01,complaint,Flight Problem,26.3,2026-08.pdf
+2026-08-01,complaint,Refund,17.3,2026-08.pdf
+2026-08-01,complaint,Catering,1.4,2026-08.pdf
+2026-08-01,complaint,Fare,0.7,2026-08.pdf
+2026-08-01,complaint,Staff Behaviour,0.9,2026-08.pdf
+2026-08-01,complaint,Customer Service,5.8,2026-08.pdf
+2026-08-01,complaint,Baggage,29.5,2026-08.pdf
+2026-08-01,complaint,Others,17.4,2026-08.pdf
+2026-08-01,delay,Airport,3.0,2026-08.pdf
+2026-08-01,delay,Wx,5.0,2026-08.pdf
+2026-08-01,delay,ATC,6.0,2026-08.pdf
+2026-08-01,delay,Misc,3.0,2026-08.pdf
+2026-08-01,delay,Reactionary,65.0,2026-08.pdf
+2026-08-01,delay,Pax,2.0,2026-08.pdf
+2026-08-01,delay,Ramp,2.0,2026-08.pdf
+2026-08-01,delay,Tech,6.0,2026-08.pdf
+2026-08-01,delay,Ops,8.0,2026-08.pdf
+2026-09-01,cancellation,Misc,18.1,2026-09.pdf
+2026-09-01,cancellation,Technical,37.8,2026-09.pdf
+2026-09-01,cancellation,Weather,12.1,2026-09.pdf
+2026-09-01,cancellation,Commercial,0.8,2026-09.pdf
+2026-09-01,cancellation,Operational,31.2,2026-09.pdf
+2026-09-01,complaint,Flight Problem,29.6,2026-09.pdf
+2026-09-01,complaint,Disability,0.2,2026-09.pdf
+2026-09-01,complaint,Refund,20.8,2026-09.pdf
+2026-09-01,complaint,Fare,0.2,2026-09.pdf
+2026-09-01,complaint,Staff Behaviour,1.4,2026-09.pdf
+2026-09-01,complaint,Others,19.5,2026-09.pdf
+2026-09-01,complaint,Baggage,22.7,2026-09.pdf
+2026-09-01,complaint,Customer Service,4.8,2026-09.pdf
+2026-09-01,complaint,Catering,0.6,2026-09.pdf
+2026-09-01,delay,Airport,4.0,2026-09.pdf
+2026-09-01,delay,Wx,3.0,2026-09.pdf
+2026-09-01,delay,ATC,9.0,2026-09.pdf
+2026-09-01,delay,Misc,2.0,2026-09.pdf
+2026-09-01,delay,Reactionary,65.0,2026-09.pdf
+2026-09-01,delay,Pax,3.0,2026-09.pdf
+2026-09-01,delay,Ramp,1.0,2026-09.pdf
+2026-09-01,delay,Tech,6.0,2026-09.pdf
+2026-09-01,delay,Ops,7.0,2026-09.pdf

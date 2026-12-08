@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headwind: India's airlines, by the numbers</title>
+<meta name="description" content="An analyst's read of 27 DGCA reports: the IndiGo crisis, an early-warning control chart, market concentration, operations vs profit, and how closed airspace reshapes India's routes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#gate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13l8-2 4-8h2l-2 8 6 1 2-2h1l-1 4 1 4h-1l-2-2-6 1 2 8h-2l-4-8-8-2z" fill="#ff8a3d" transform="rotate(90 12 12)"/></svg><b>Head<span>wind</span></b></a><div class="links" id="navl">
+<a href="#crisis">Crisis</a><a href="#warning">Early warning</a><a href="#market">Market</a><a href="#money">Money</a><a href="#airspace">Airspace</a><a href="#twist">Complaints</a><a href="#airlines">Airlines</a><a href="#airports">Airports</a><a href="#forecast">Forecast</a><a href="#query">SQL</a><a href="#toolkit">Toolkit</a><a href="#method">Method</a></div></div><div id="prog"></div></nav>
+
+<aside id="rail" aria-hidden="true"><div class="line"></div><div id="railT"></div><svg id="plane" viewBox="0 0 24 24"><path d="M2 13l8-2 4-8h2l-2 8 6 1 2-2h1l-1 4 1 4h-1l-2-2-6 1 2 8h-2l-4-8-8-2z" fill="#ff8a3d" transform="rotate(90 12 12)"/></svg><div id="alt">0 ft</div></aside>
+
+<!-- ============ 00 · GATE: executive summary ============ -->
+<header class="band hero" id="gate" data-alt="0" data-layer="Gate"><div class="wrap">
+<div class="eyebrow"><i></i>Headwind · India's airlines, by the numbers</div>
+<h1>India's biggest airline cancelled <em>1 in 10</em> flights. The data saw it coming.</h1>
+<p class="dek">I went through 27 monthly reports from DGCA, India's aviation regulator, covering January 2023 to September 2026. Here's what went wrong in December 2025, the warning sign a month before, who gained, what it cost, and how closed skies are making some flights much longer.</p>
+<div class="board" id="kpis"></div>
+<p class="small" id="asof" style="margin-top:12px;font-family:var(--mono);letter-spacing:.04em"></p>
+<div class="bl">
+<div><h3>In short</h3><ol id="bottom"></ol></div>
+<div class="reco"><h3 style="font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--glow2);margin:0 0 8px">What I'd do about it</h3>
+<p style="margin-top:0;color:var(--ink);font:500 19px/1.4 var(--serif)">Check every month whether flights are running inside their normal range, and be careful when almost everyone flies with one or two airlines.</p>
+<ul><li><b>Airlines:</b> when on-time numbers fall below their normal range, treat it as an alarm and check crew plans. In 2025 that alarm rang a month early.</li><li><b>Investors:</b> running on time didn't guarantee profit. Fuel prices and the rupee matter just as much, so look at both.</li><li><b>Regulators:</b> two airline groups carry 9 out of 10 passengers. When one of them fails, lakhs of people have nowhere else to go.</li></ul></div>
+</div>
+<div class="figure herofig rv"><div class="ft"><h3>How often IndiGo cancelled flights, month by month</h3><span class="small">Hover for values</span></div>
+<div class="fig tall" id="hero" role="img" aria-label="IndiGo's monthly cancellation rate, below 2% for almost three years, then spiking to 9.65% in December 2025"></div>
+<div class="src">SOURCE · DGCA MONTHLY REPORTS · EACH DOT IS A MONTH WITH A REPORT</div></div>
+</div></header>
+
+<div class="layer-sep"></div>
+<!-- ============ 01 · CRISIS (scrollytelling) ============ -->
+<section class="band" id="crisis" data-alt="10000" data-layer="Take-off"><div class="wrap">
+<div class="kicker"><span class="no">01</span><span class="rule"></span><span>The crisis</span><span class="alt">10,000 ft · take-off</span></div>
+<h2>December 2025 was 28 times worse than a normal month</h2>
+<p class="dek">From 1 November 2025, new rules gave pilots more rest between flights, and airlines, especially IndiGo, struggled to find enough crew. Scroll down to see how it unfolded.</p>
+<div class="scrolly">
+<div class="sticky"><div class="figure" style="margin-top:0"><div class="ft"><h3>Passengers whose flight was cancelled, all airlines</h3></div><p class="sub" id="storySub">Each month with a DGCA report</p>
+<div class="fig" id="spike" role="img" aria-label="Passengers affected by cancellations per month; December 2025 far above all others"></div>
+<div class="src">SOURCE · DGCA monthly reports, CAR summary</div></div></div>
+<div class="steps" id="steps">
+<div class="step" data-s="0"><div><div class="when">Jan 2023 – Sep 2025</div><h3>Three quiet years</h3><p id="st0"></p></div></div>
+<div class="step" data-s="1"><div><div class="when">November 2025</div><h3>New duty rules, first cracks</h3><p id="st1"></p></div></div>
+<div class="step" data-s="2"><div><div class="when">December 2025</div><h3>The collapse</h3><p id="st2"></p></div></div>
+<div class="step" data-s="3"><div><div class="when">February – September 2026</div><h3>Back to normal, fast</h3><p id="st3"></p></div></div>
+</div></div>
+<div class="two rv">
+<div class="figure"><div class="ft"><h3>Size of the crisis</h3></div><div class="scroll" style="margin-top:10px"><table id="sizeT"><thead><tr><th>Measure</th><th>Normal</th><th>Dec 2025</th><th>Times</th></tr></thead><tbody></tbody></table></div>
+<div class="src">NORMAL = THE AVERAGE OF 18 MONTHS BEFORE OCTOBER 2025</div></div>
+<div class="figure"><div class="ft"><h3>Why flights were cancelled</h3></div><p class="sub">Share of cancelled flights, by reason</p>
+<div class="key"><span><i style="background:#8f9abb"></i>Normal month</span><span><i style="background:var(--glow)"></i>December 2025</span></div>
+<div class="dumb" id="cancD"></div><div class="src">"OPERATIONAL" MEANS CREW AND SCHEDULING PROBLEMS</div></div>
+</div></div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 02 · EARLY WARNING (control chart) ============ -->
+<section class="band" id="warning" data-alt="18000" data-layer="Turbulence"><div class="wrap">
+<div class="kicker"><span class="no">02</span><span class="rule"></span><span>Early warning</span><span class="alt">18,000 ft · turbulence</span></div>
+<h2>A simple check spotted trouble at IndiGo a month early</h2>
+<p class="dek">Think of it like checking a body temperature. Each airline has a normal range for how many of its flights run on time, worked out from its own past. When a month falls outside that range, something is off. I set the normal range using only data up to June 2025, long before the crisis, so the check couldn't "know" what was coming. Factories use the same idea, called a control chart.</p>
+<div class="arow"><div><div class="small" style="margin-bottom:8px">Airline</div><div class="seg" id="spcA" role="group" aria-label="Airline"></div></div>
+<div><div class="small" style="margin-bottom:8px">Measure</div><div class="seg" id="spcK" role="group" aria-label="Measure"><button data-k="on_time_pct" aria-pressed="true">On-time %</button><button data-k="cancellation_pct" aria-pressed="false">Cancelled %</button></div></div></div>
+<div class="figure"><div class="ft"><h3 id="spcT"></h3><span class="small">Hover for values</span></div>
+<div class="key"><span><i style="background:rgba(255,255,255,.18);height:10px"></i>Normal range</span><span><i style="background:var(--cloud2)"></i>Average</span><span><i style="background:var(--rose);height:8px;width:8px;border-radius:50%"></i>Outside the normal range</span></div>
+<div class="fig" id="spc" role="img" aria-label="Control chart with normal range band and flagged months"></div>
+<div class="src">HOW IT'S WORKED OUT · NORMAL RANGE = AVERAGE ± 3 × THE TYPICAL MONTH-TO-MONTH CHANGE · SET FROM MONTHS UP TO JUNE 2025 · BUILT IN SQL (v_control_chart)</div></div>
+<div class="stats" id="spcStats"></div>
+<details class="panel" style="margin-top:22px" id="briefBox"><summary id="briefTitle">Monthly brief</summary><div id="briefBody"></div></details>
+</div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 03 · MARKET: recovery, who won, concentration ============ -->
+<section class="band" id="market" data-alt="26000" data-layer="Climb"><div class="wrap">
+<div class="kicker"><span class="no">03</span><span class="rule"></span><span>The market</span><span class="alt">26,000 ft · climb</span></div>
+<h2>The crisis didn't weaken India's two biggest airlines. They came out even bigger.</h2>
+<p class="dek" id="mktDek"></p>
+<div class="two even rv">
+<div class="figure"><div class="ft"><h3>Who gained when IndiGo stumbled</h3></div><p class="sub">Change in share of passengers, December 2025 vs July–September 2025 (percentage points)</p>
+<div class="div" id="shiftD"></div><div class="src">BUILT IN SQL (v_share_shift)</div></div>
+<div class="figure"><div class="ft"><h3>How long the gains lasted</h3></div><p class="sub">Change in share of passengers vs July–September 2025 (percentage points)</p>
+<div class="key" id="shKey"></div><div class="fig sm" id="shiftL" role="img" aria-label="Share change by airline group after the crisis"></div><div class="src">SHADED = CRISIS MONTHS (DEC 2025 – FEB 2026)</div></div>
+</div>
+<div class="figure rv"><div class="ft"><h3>How much the market depends on just a few airlines</h3><span class="small">Hover for values</span></div>
+<p class="sub">A "concentration score" that competition regulators use (its full name is the Herfindahl-Hirschman Index, or HHI). Square each airline's share of passengers and add them up. 10,000 would mean one airline has everyone. Above 1,800 counts as highly concentrated.</p>
+<div class="fig" id="hhi" role="img" aria-label="HHI of India's domestic airline market, far above the highly concentrated threshold"></div>
+<div class="src">1,800 LINE FROM THE 2023 US MERGER GUIDELINES · BUILT IN SQL (v_market_concentration)</div></div>
+<div class="figure rv"><div class="ft"><h3>Share of passengers, by airline group</h3><span class="small">Hover for values</span></div>
+<div class="key" id="msKey"></div>
+<div class="fig" id="share" role="img" aria-label="Market share by airline, Jan 2023 to Sep 2026"></div>
+<div class="src">AIR INDIA GROUP INCLUDES VISTARA AND AIX CONNECT</div></div>
+<div class="two even rv">
+<div class="figure"><div class="ft"><h3>Flights were back on time by May 2026</h3></div><div class="key" id="otpKey"></div><div class="fig sm" id="otp" role="img" aria-label="On-time performance by airline from June 2025"></div><div class="src">EACH AIRLINE'S SHARE OF FLIGHTS ON TIME AT THE BIG CITY AIRPORTS</div></div>
+<div class="figure"><div class="ft"><h3>The quiet collapse: SpiceJet</h3></div><p class="sub">It went from carrying 7.3% of passengers to 0.6%. In August–September 2026 it cancelled about 1 in 5 flights.</p><div class="fig sm" id="spice" role="img" aria-label="SpiceJet market share falling"></div><div class="src">SHARE OF DOMESTIC PASSENGERS</div></div>
+</div></div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 04 · MONEY: operations vs profit ============ -->
+<section class="band" id="money" data-alt="38000" data-layer="Cruise"><div class="wrap">
+<div class="kicker"><span class="no">04</span><span class="rule"></span><span>The money</span><span class="alt">38,000 ft · cruise</span></div>
+<h2>The crisis explains one bad quarter, but not IndiGo's whole profit story</h2>
+<p class="dek" id="moneyDek"></p>
+<div class="figure rv"><div class="ft"><h3>IndiGo's profit each quarter, with its on-time record underneath</h3><span class="small">Two charts, same quarters</span></div>
+<p class="sub">Profit after tax, ₹ crore</p>
+<div class="fig sm" id="indC" role="img" aria-label="IndiGo quarterly net profit"></div>
+<p class="sub" style="margin-top:18px">Share of IndiGo flights on time in the same quarter (months with a DGCA report)</p>
+<div class="fig xs" id="opsO" role="img" aria-label="IndiGo quarterly average on-time performance"></div>
+<p class="cap" id="indCap"></p>
+<div class="src">SOURCE · INDIGO'S QUARTERLY RESULTS (VIA SCREENER.IN) AND DGCA · SQL QUERY A18</div></div>
+<div class="two even rv">
+<div class="figure"><div class="ft"><h3>What airlines spent on stranded passengers</h3></div><p class="sub">Meals, hotels and compensation for cancelled flights, ₹ lakh, all airlines</p><div class="fig sm" id="compC" role="img" aria-label="Facilities and compensation for cancellations per month, spiking in December 2025"></div>
+<div class="src">OF DECEMBER'S ₹2,428 LAKH, INDIGO SPENT ₹2,275 LAKH</div></div>
+<div class="note-card"><h3>How to read this</h3><p>IndiGo's profit goes up and down with the seasons. July–September is always weak, and October–December is usually its best quarter.</p><p>That's why the crisis quarter stands out: sales still grew about 6%, but profit dropped by about three-quarters.</p><p>Then something else happens. In 2026 IndiGo was running on time again (80–91% of flights), but it still lost money. That was the year the Iran conflict pushed fuel prices sharply higher. The company's results don't break costs down by cause, so we can't say exactly how much was fuel, the rupee or something else.</p></div>
+</div></div></section>
+
+<!-- ============ 05 · AIRSPACE ============ -->
+<section class="band" id="airspace" data-alt="38000" data-layer="Cruise"><div class="wrap">
+<div class="kicker"><span class="no">05</span><span class="rule"></span><span>Two walls in the sky</span><span class="alt">38,000 ft · cruise</span></div>
+<h2 id="airTitle">How closed skies make flights from India longer</h2>
+<p class="dek">Since 23 April 2025, Indian planes haven't been allowed to fly over Pakistan. In early 2026, Indian airlines also stopped flying over Iran. So planes have to go around, like taking a detour around a closed road. For 26 real routes, I worked out the shortest way around, and what the extra distance means in time, fuel, pollution and money.</p>
+<div class="arow">
+<div><div class="small" style="margin-bottom:8px">Scenario</div><div class="seg" id="scen" role="group" aria-label="Airspace scenario">
+<button data-s="open" aria-pressed="false">Open skies</button><button data-s="pakistan" aria-pressed="true">Pakistan closed</button><button data-s="pak_iran" aria-pressed="false">+ Iran avoided</button></div></div>
+<label>Route<select id="airR"></select></label>
+<label>Jet fuel price · <b id="fuelV"></b><input type="range" id="fuel" min="500" max="1700" step="10" value="1260"></label>
+<label>Seats filled · <b id="lfV"></b><input type="range" id="lf" min="50" max="100" step="1" value="85"></label>
+</div>
+<div class="two wide">
+<div><div class="map" id="map" role="img" aria-label="Map of the selected route under each airspace scenario"></div>
+<div class="mkey"><span><i style="background:rgba(255,111,145,.45)"></i>Closed to Indian airlines: Pakistan + nearby sea area</span><span><i style="background:rgba(242,193,78,.45)"></i>Avoided from 2026: Iran, Iraq</span><span><i style="background:rgba(152,135,143,.35)"></i>Always avoided: conflict zones, high mountains</span></div>
+<p class="cap">Shaded areas show where planes avoid flying, not country borders. Coastlines: Natural Earth. Dashed line = the normal route, orange = Pakistan closed, pink = Iran avoided too.</p></div>
+<div><div class="readout" id="readout"></div><div id="rangeWarn"></div></div>
+</div>
+<h3 style="margin-top:40px">Does the model match what really happened?</h3>
+<div class="rcs" id="checks"></div>
+<div class="figure"><div class="ft"><h3>Every route in the model</h3></div>
+<div class="scroll" style="margin-top:8px"><table id="airT"><thead><tr><th>Route</th><th>Aircraft</th><th>Open skies</th><th>Extra distance</th><th>Extra time</th><th>Extra / passenger</th><th>Range</th></tr></thead><tbody></tbody></table></div>
+<p class="cap">Routes heading west, to Europe and North America. "Extra" means compared with the normal route, for the scenario you picked. Fuel use, seats and range are typical numbers for each plane type. Real planes must follow fixed air routes, so real detours are usually a bit longer than these. Sources: <a href="https://aerocorner.com/news/pakistan-airspace-ban-indian-airlines-november-24/" rel="noopener">AeroCorner</a>, <a href="https://profit.pakistantoday.com.pk/2026/01/20/pakistan-extends-ban-on-indian-aircraft-use-of-airspace-until-feb-24" rel="noopener">Profit / Reuters</a>, <a href="https://www.newsbytesapp.com/news/india/irans-airspace-closure-leads-to-flight-cancelations-by-indigo-air-india/tldr" rel="noopener">NewsBytes</a>, <a href="https://www.iata.org/en/publications/economics/fuel-monitor/" rel="noopener">IATA fuel monitor</a>.</p></div>
+</div></section>
+
+<!-- ============ 06 · COMPLAINTS ============ -->
+<section class="band" id="twist" data-alt="38000" data-layer="Cruise"><div class="wrap">
+<div class="kicker"><span class="no">06</span><span class="rule"></span><span>The twist</span><span class="alt">38,000 ft · cruise</span></div>
+<h2>Complaints stayed high after the crisis, but at every big airline, not just IndiGo</h2>
+<div class="two">
+<div><p class="dek" style="margin-top:0">IndiGo now gets about 7 times more complaints per passenger than it did before the crisis. On its own, that sounds like lasting damage.</p>
+<p>But Air India and Akasa, which had no crisis, also get about 5 times more. So complaints went up everywhere, and IndiGo still gets the fewest complaints per passenger of the big airlines.</p>
+<p>Two months after the crisis, more than half of all complaints (58%) were about bags. Normally it's about 1 in 5. Planes got back to normal faster than luggage did.</p></div>
+<div class="figure" style="margin-top:0"><div class="ft"><h3>Complaints per 10,000 passengers</h3></div><div class="key"><span><i style="background:#8f9abb"></i>Before (Jan 2023 – Sep 2025)</span><span><i style="background:var(--glow)"></i>After (Mar – Sep 2026)</span></div><div class="dumb" id="compD"></div>
+<div class="scroll" style="margin-top:22px"><table id="reasT"><thead><tr><th>Complaint about</th><th>Before</th><th>Dec 25</th><th>Feb 26</th><th>After</th></tr></thead><tbody></tbody></table></div></div>
+</div></div></section>
+
+<!-- ============ 07 · AIRLINES ============ -->
+<section class="band" id="airlines" data-alt="38000" data-layer="Cruise"><div class="wrap">
+<div class="kicker"><span class="no">07</span><span class="rule"></span><span>Departure board</span><span class="alt">38,000 ft · cruise</span></div>
+<h2>Every airline, regional ones included</h2>
+<p class="dek">Averages for July–September 2026. "Reliable" means at least 85% of flights on time and fewer than 1 in 100 cancelled. "Avoid" means fewer than half on time, or more than 5 in 100 cancelled.</p>
+<div class="scroll" style="margin-top:24px"><table class="board2" id="boardT"><thead><tr><th>Airline</th><th>Share</th><th>On time</th><th>Cancelled</th><th>Complaints /10k</th><th>Seats filled</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+<div class="stats" id="regStats"></div>
+</div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 08 · AIRPORTS ============ -->
+<section class="band" id="airports" data-alt="20000" data-layer="Descent"><div class="wrap">
+<div class="kicker"><span class="no">08</span><span class="rule"></span><span>Airports</span><span class="alt">20,000 ft · descent</span></div>
+<h2>Mumbai airport is the worst for delays, in 26 of 27 months</h2>
+<div class="two">
+<div class="figure" style="margin-top:0"><div class="ft"><h3>Share of flights on time, all airlines</h3></div><div class="rows" id="apR"></div><div class="src">MONTHS WITH AIRPORT DATA (JUL 2025 – SEP 2026)</div></div>
+<div class="figure" style="margin-top:0"><div class="ft"><h3>Mumbai vs Bengaluru, Delhi and Hyderabad</h3></div><div class="key"><span><i style="background:var(--rose)"></i>Mumbai</span><span><i style="background:#8f9abb"></i>Average of the other three</span></div>
+<div class="fig sm" id="bom" role="img" aria-label="Mumbai on-time performance below the other three airports almost every month"></div><div class="src">SHARE OF FLIGHTS ON TIME, ALL AIRLINES</div></div>
+</div></div></section>
+
+<!-- ============ 09 · FORECAST ============ -->
+<section class="band" id="forecast" data-alt="12000" data-layer="Descent"><div class="wrap">
+<div class="kicker"><span class="no">09</span><span class="rule"></span><span>Forecast</span><span class="alt">12,000 ft · descent</span></div>
+<h2 id="fcH">Passenger forecast</h2>
+<div class="two">
+<div><p class="dek" style="margin-top:0">How it works: take the same month last year, then nudge it up or down depending on whether the last three months were busier or quieter than a year before. For December, I add back the passengers whose flights were cancelled in December 2025, so the crisis doesn't pull the forecast down.</p>
+<p id="fcTxt"></p><p class="small" id="fcNote"></p></div>
+<div class="figure" style="margin-top:0"><div class="ft"><h3>Domestic passengers per month, lakh</h3></div><div class="fig sm" id="fcC" role="img" aria-label="Monthly domestic passengers with a three-month forecast and range"></div><div class="src">SHADED BAND = HOW FAR OFF THE METHOD USUALLY IS</div></div>
+</div></div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 10 · QUERY THE DATA ============ -->
+<section class="band" id="query" data-alt="6000" data-layer="Approach"><div class="wrap">
+<div class="kicker"><span class="no">10</span><span class="rule"></span><span>Query the data</span><span class="alt">6,000 ft · approach</span></div>
+<h2>Check any number yourself</h2>
+<p class="dek">The whole database is built into this page. Pick an example question below, or write your own in SQL, the language used to ask databases questions. Everything runs on your own device.</p>
+<p class="small" style="margin-top:14px">Tables you can ask about: <code>fact_industry_month</code> <code>v_group_month</code> <code>v_market_concentration</code> <code>v_share_shift</code> <code>v_control_chart</code> <code>fact_indigo_quarter</code> <code>fact_airport_otp</code> <code>fact_reason_month</code> <code>dim_month</code> <code>data_audit</code></p>
+<div class="btnrow" id="sqlPresets" style="margin-top:14px"></div>
+<div class="editor"><div class="bar"><i></i><i></i><i></i><span style="margin-left:8px">headwind.db · SQLite</span></div><textarea id="sqlBox" aria-label="SQL query" spellcheck="false"></textarea></div>
+<div class="btnrow" style="margin-top:12px;align-items:center"><button class="btn" id="sqlRun">Run query</button><span class="small" id="sqlMsg"></span></div>
+<div class="sqlout" id="sqlOut"></div>
+</div></section>
+
+<div class="layer-sep"></div>
+<!-- ============ 11 · TOOLKIT ============ -->
+<section class="band" id="toolkit" data-alt="0" data-layer="Landing"><div class="wrap">
+<div class="kicker"><span class="no">11</span><span class="rule"></span><span>Traveller toolkit</span><span class="alt">0 ft · landing</span></div>
+<h2>Before you book</h2>
+<p class="dek">Handy tools built on the same data, plus airline and airport information. Always check with your airline before you fly.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="tool" id="t-check" role="tabpanel">
+<div class="ctrl panel"><label>Airline<select id="ckA"></select></label><label>Airport<select id="ckP"></select></label>
+<p class="small">Jul – Sep 2026 averages. On-time % is for that airline at that airport.</p>
+<h3 style="margin-top:6px">Compare fares for a route</h3><label>From<select id="goF"></select></label><label>To<select id="goT"></select></label><label>Date<input id="goD" type="date"></label>
+<a class="btn" id="goL" href="#" rel="noopener">Search on Google Flights</a><p class="small">Opens a live fare search (prices change by the minute).</p></div>
+<div class="panel"><div id="ckOut"></div></div></div>
+<div class="tool" id="t-bag" role="tabpanel">
+<div class="ctrl panel"><label>Airline<select id="bgA"></select></label>
+<label>Flight<select id="bgR"><option value="dom">Domestic (India)</option><option value="intl">International</option></select></label>
+<label>Cabin bag weight (kg)<input id="bgC" type="number" min="0" step="0.5" value="6.5" inputmode="decimal"></label>
+<label>Check-in bag weight (kg)<input id="bgH" type="number" min="0" step="0.5" value="16" inputmode="decimal"></label></div>
+<div class="panel" id="bgOut"></div></div>
+<div class="tool" id="t-lay" role="tabpanel">
+<div class="ctrl panel"><label>Airport<select id="lyP"></select></label><label>Layover length (hours)<input id="lyH" type="number" min="1" max="24" step="1" value="7" inputmode="numeric"></label></div>
+<div class="panel" id="lyOut"></div></div>
+<div class="recs">
+<div class="panel"><h3>For travellers</h3><ol><li>If you need to arrive on time, Akasa Air and IndiGo are the best right now (about 91% of flights on time).</li><li>Leave extra time if you're changing flights in Mumbai.</li><li>Avoid SpiceJet when you can't afford to be late, until it cancels fewer than about 2 in 100 flights.</li></ol></div>
+<div class="panel"><h3>For airline operations teams</h3><ol><li>Check the on-time "normal range" every month. In 2025 it gave a month's warning.</li><li>Plan planes around the detour, not the map: with Pakistan and Iran both avoided, some flights to North America are too long to fly without stopping.</li><li>Plan crew for the strictest rules, not just today's.</li><li>Track lost and delayed bags separately. They take months longer to recover than flights do.</li></ol></div>
+</div>
+</div></section>
+
+<!-- ============ METHOD ============ -->
+<section class="band" id="method" style="background:rgba(0,0,0,.18)"><div class="wrap">
+<div class="kicker"><span class="no">—</span><span class="rule"></span><span>Method & data</span></div>
+<h2>How I built this</h2>
+<div class="two even">
+<div><p>I downloaded 27 monthly reports from DGCA's website (PDFs of 17–20 pages each). A Python program reads the tables out of them and stores everything in a database, with automatic checks to catch mistakes. The concentration score, the changes in market share and the normal ranges are all worked out in SQL. IndiGo's profit numbers come from its published quarterly results. For the airspace map, a program finds the shortest way around the closed areas on a globe, using Dijkstra's shortest-path algorithm. Every Monday, an automatic job checks for a new report and updates the data, this page and the monthly summary.</p>
+<p><span class="pill">Python</span><span class="pill">pdfplumber</span><span class="pill">pandas</span><span class="pill">SQLite</span><span class="pill">window functions</span><span class="pill">statistical process control</span><span class="pill">HHI</span><span class="pill">shapely</span><span class="pill">Dijkstra</span><span class="pill">sql.js</span><span class="pill">SVG</span><span class="pill">GitHub Actions</span></p>
+<h3 style="margin-top:26px">Download the data</h3><div class="dl" id="dl"></div></div>
+<div><h3>Every month, checked</h3><p class="small" style="margin-top:6px" id="covSum"></p><div class="cov" id="cov" role="img" aria-label="Data coverage by month"></div><div class="covkey"><span><i style="background:var(--glow)"></i>Has its own report</span><span><i style="box-shadow:inset 0 0 0 2px var(--glow2)"></i>Passenger numbers only, from a later report</span><span><i style="background:rgba(255,255,255,.08)"></i>No data</span></div>
+<details open><summary>Automatic checks (all passing)</summary><ul class="clean"><li>Each month, the airlines' shares of passengers add up to 100%.</li><li>Airline complaints add up exactly to DGCA's total.</li><li>Complaints per 10,000 passengers match the raw numbers.</li><li>The reasons for cancellations and delays add up to 100%.</li><li>No percentage is below 0 or above 100.</li><li>718 numbers appear in more than one report (361 passenger counts and 357 seat-filling figures). They all match except one: DGCA later changed Air India's Aug 2023 seat-filling figure (84.5% → 84.7%); I use the newest version.</li><li>IndiGo's profit numbers add up correctly.</li></ul></details>
+<details><summary>Good to know</summary><ul class="clean"><li>18 of the 45 months have no report on DGCA's website (including Jan, Mar and Apr 2026). Passenger numbers still cover 41 months, because each report repeats the earlier months of the year. Other numbers cover 27 months.</li><li>Air India, Vistara and AIX Connect are counted together as "Air India Group".</li><li>The normal ranges are based on months up to June 2025. They also catch monsoon months (Jul–Sep 2024), so a warning means "take a closer look", not "crisis".</li><li>The airspace numbers are the shortest possible detour. Real flights follow fixed air routes, so they're usually a bit longer. Fuel use, seats and range are typical numbers for each plane type.</li><li>Baggage, layover and airport-access details come from airline and airport websites (checked <span id="chk"></span>) and can change.</li><li>The data shows what happened and when. It can't always tell us why.</li></ul></details></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div><b style="color:var(--ink);font-family:var(--serif)">Headwind</b> · Source: DGCA monthly domestic traffic reports. Not affiliated with DGCA or any airline.</div>
+<div><a href="https://github.com/Shravaanii">GitHub</a> · <a href="https://www.linkedin.com/in/shravani-chavan-">LinkedIn</a> · shravanichavan308@gmail.com</div>
+</div></footer>
+
+<div class="tip" id="tip"></div>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

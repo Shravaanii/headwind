@@ -1,0 +1,466 @@
+{
+ "checked_on": "2026-11-27",
+ "baggage": [
+  {
+   "airline": "IndiGo",
+   "cabin_kg": 7,
+   "personal": "1 personal item (about 3 kg)",
+   "cabin_size": "55 x 35 x 25 cm",
+   "dom_checked_kg": 15,
+   "dom_note": "Saver fare. 'Lite' fare has no free check-in bag (15 kg can be bought).",
+   "intl_checked": "20 to 30 kg depending on route",
+   "excess": "About Rs 600-1,200 per kg at the airport; cheaper if bought online",
+   "url": "https://www.goindigo.in/baggage/baggage-allowance.html"
+  },
+  {
+   "airline": "Air India",
+   "cabin_kg": 7,
+   "personal": "1 personal item",
+   "cabin_size": "55 x 40 x 20 cm",
+   "dom_checked_kg": 15,
+   "dom_note": "Economy Comfort / Comfort Plus. Flex fare: 25 kg.",
+   "intl_checked": "Varies by market (e.g. 2 x 23 kg to North America)",
+   "excess": "Charged per kg; see airline page",
+   "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html"
+  },
+  {
+   "airline": "Air India Express",
+   "cabin_kg": 7,
+   "personal": "1 personal item",
+   "cabin_size": "see airline page",
+   "dom_checked_kg": 15,
+   "dom_note": "Value / Flex fares. 'Lite' fare is cabin bag only.",
+   "intl_checked": "Varies; piece concept on many Gulf routes",
+   "excess": "Charged per kg; see airline page",
+   "url": "https://www.airindiaexpress.com/"
+  },
+  {
+   "airline": "Akasa Air",
+   "cabin_kg": 7,
+   "personal": "1 personal item",
+   "cabin_size": "55 x 35 x 25 cm",
+   "dom_checked_kg": 15,
+   "dom_note": "Saver and Flexi fares.",
+   "intl_checked": "Varies by route",
+   "excess": "Cheaper if bought before travel",
+   "url": "https://www.akasaair.com/"
+  },
+  {
+   "airline": "SpiceJet",
+   "cabin_kg": 7,
+   "personal": "1 personal item",
+   "cabin_size": "55 x 35 x 25 cm",
+   "dom_checked_kg": 15,
+   "dom_note": "SpiceSaver fare.",
+   "intl_checked": "20 to 30 kg depending on route",
+   "excess": "Charged per kg; see airline page",
+   "url": "https://www.spicejet.com/"
+  },
+  {
+   "airline": "Alliance Air (regional)",
+   "cabin_kg": 5,
+   "personal": "Additional personal items as listed by airline",
+   "cabin_size": "see airline page",
+   "dom_checked_kg": 15,
+   "dom_note": "10 kg on Kullu sectors and Dornier flights.",
+   "intl_checked": "20 kg",
+   "excess": "Charged per kg; international Rs 750 per kg",
+   "url": "https://plone.allianceair.in/allianceair/en/assets/policy/baggage-policy-19-08-2026.pdf"
+  },
+  {
+   "airline": "Star Air (regional)",
+   "cabin_kg": 7,
+   "personal": "see airline page",
+   "cabin_size": "see airline page",
+   "dom_checked_kg": 15,
+   "dom_note": "Economy (as listed by travel sites); confirm with airline.",
+   "intl_checked": "n/a",
+   "excess": "see airline page",
+   "url": "https://www.starair.in/"
+  },
+  {
+   "airline": "Fly91 (regional)",
+   "cabin_kg": null,
+   "personal": "see airline page",
+   "cabin_size": "see airline page",
+   "dom_checked_kg": null,
+   "dom_note": "Allowance depends on fare; check your booking.",
+   "intl_checked": "n/a",
+   "excess": "Rs 550 per kg at the airport",
+   "url": "https://support.fly91.in/portal/en/kb/articles/baggage-allowance"
+  }
+ ],
+ "airports": [
+  {
+   "code": "BOM",
+   "city": "Mumbai",
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "url": "https://csmia.adaniairports.com/",
+   "inside": [
+    "Walk the Jaya He museum, a long art gallery built into Terminal 2",
+    "Lounges and transit rooms inside T2 for short rests"
+   ],
+   "outside": [
+    "Juhu Beach, roughly 30-45 minutes by road depending on traffic",
+    "Bandra Bandstand sea-front promenade"
+   ],
+   "access": [
+    "Metro Line 3 (Aqua Line) has stations at Terminal 1 and Terminal 2",
+    "Prepaid taxis and app cabs at arrivals"
+   ],
+   "tip": "Mumbai traffic is unpredictable: only leave the airport if your layover is 6 hours or more."
+  },
+  {
+   "code": "DEL",
+   "city": "Delhi",
+   "name": "Indira Gandhi International Airport",
+   "url": "https://www.newdelhiairport.in/",
+   "inside": [
+    "Transit hotel inside Terminal 3 for long waits",
+    "Large shopping and food area in T3"
+   ],
+   "outside": [
+    "Aerocity hotel and dining district, one stop on the Airport Express metro",
+    "Qutub Minar, roughly 30-45 minutes by road"
+   ],
+   "access": [
+    "Airport Express metro line from Terminal 3 to New Delhi station (about 20 minutes)",
+    "Prepaid taxis and app cabs at arrivals"
+   ],
+   "tip": "Aerocity is the best short escape: food, cafes and back in under 2 hours."
+  },
+  {
+   "code": "BLR",
+   "city": "Bengaluru",
+   "name": "Kempegowda International Airport",
+   "url": "https://www.bengaluruairport.com/",
+   "inside": [
+    "Terminal 2 is designed as a 'terminal in a garden': worth walking through",
+    "Lounges and food court"
+   ],
+   "outside": [
+    "Nandi Hills, roughly 45-60 minutes by road",
+    "The city centre is far (about 1-1.5 hours)"
+   ],
+   "access": [
+    "BMTC Vayu Vajra airport buses to many city areas",
+    "App cabs and airport taxis"
+   ],
+   "tip": "The city is far: under 7 hours, stay at the airport and explore Terminal 2."
+  },
+  {
+   "code": "HYD",
+   "city": "Hyderabad",
+   "name": "Rajiv Gandhi International Airport",
+   "url": "https://www.hyderabad.aero/",
+   "inside": [
+    "Lounges, food court and shopping"
+   ],
+   "outside": [
+    "Golconda Fort, roughly 45-60 minutes by road",
+    "Charminar and the old city, about an hour"
+   ],
+   "access": [
+    "Pushpak airport buses (TGSRTC) to the city",
+    "App cabs and airport taxis"
+   ],
+   "tip": "Hyderabad biryani near the old city is worth a 6+ hour layover."
+  },
+  {
+   "code": "MAA",
+   "city": "Chennai",
+   "name": "Chennai International Airport",
+   "url": "https://www.aai.aero/en/airports/chennai",
+   "inside": [
+    "Lounges and food outlets in both terminals"
+   ],
+   "outside": [
+    "Marina Beach, roughly 45 minutes by road",
+    "Kapaleeshwarar Temple in Mylapore"
+   ],
+   "access": [
+    "Chennai Metro has an Airport station",
+    "Suburban trains at Tirusulam station next to the airport"
+   ],
+   "tip": "Metro makes Chennai one of the easiest airports to leave and come back to."
+  },
+  {
+   "code": "CCU",
+   "city": "Kolkata",
+   "name": "Netaji Subhas Chandra Bose International Airport",
+   "url": "https://www.aai.aero/en/airports/kolkata",
+   "inside": [
+    "Lounges and food outlets"
+   ],
+   "outside": [
+    "Victoria Memorial, roughly 45-60 minutes by road",
+    "New Town and Eco Park, closer to the airport"
+   ],
+   "access": [
+    "Prepaid taxi counters at arrivals",
+    "App cabs"
+   ],
+   "tip": "Eco Park in New Town is the closest good stop for a 5-6 hour layover."
+  },
+  {
+   "code": "AMD",
+   "city": "Ahmedabad",
+   "name": "Sardar Vallabhbhai Patel International Airport",
+   "url": "https://www.adaniairports.com/",
+   "inside": [
+    "Food outlets and lounges"
+   ],
+   "outside": [
+    "Sabarmati Ashram, roughly 20-30 minutes by road"
+   ],
+   "access": [
+    "App cabs and airport taxis"
+   ],
+   "tip": "Sabarmati Ashram fits even a 4-5 hour layover."
+  },
+  {
+   "code": "COK",
+   "city": "Kochi",
+   "name": "Cochin International Airport",
+   "url": "https://www.cial.aero/",
+   "inside": [
+    "The world's first airport to run fully on solar power: look for the solar fields from the window"
+   ],
+   "outside": [
+    "Kalady, birthplace of Adi Shankaracharya, close to the airport",
+    "Fort Kochi is far (about 1-1.5 hours)"
+   ],
+   "access": [
+    "App cabs and airport taxis"
+   ],
+   "tip": "Kalady is the realistic short trip; Fort Kochi needs a long layover."
+  },
+  {
+   "code": "GAU",
+   "city": "Guwahati",
+   "name": "Lokpriya Gopinath Bordoloi International Airport",
+   "url": "https://www.adaniairports.com/",
+   "inside": [
+    "Food outlets"
+   ],
+   "outside": [
+    "Kamakhya Temple, roughly 40-60 minutes by road",
+    "Brahmaputra river front"
+   ],
+   "access": [
+    "App cabs and airport taxis"
+   ],
+   "tip": "Temple queues can be long: allow extra time."
+  },
+  {
+   "code": "LKO",
+   "city": "Lucknow",
+   "name": "Chaudhary Charan Singh International Airport",
+   "url": "https://www.adaniairports.com/",
+   "inside": [
+    "Food outlets"
+   ],
+   "outside": [
+    "Bara Imambara, roughly 40-50 minutes by road",
+    "Lucknow's kebab and chaat streets"
+   ],
+   "access": [
+    "App cabs and airport taxis"
+   ],
+   "tip": "Combine Bara Imambara with lunch in the old city on a 6+ hour layover."
+  }
+ ],
+ "fx": {
+  "date": "2026-11-26",
+  "source": "European Central Bank reference rates via frankfurter.dev",
+  "per_inr": {
+   "USD": 0.010817,
+   "EUR": 0.0098561,
+   "GBP": 0.008255,
+   "SGD": 0.013959,
+   "THB": 0.36848,
+   "JPY": 1.7227,
+   "AED": 0.039725
+  },
+  "notes_by_currency": {
+   "INR": [
+    500,
+    200,
+    100,
+    50,
+    20,
+    10
+   ],
+   "USD": [
+    100,
+    50,
+    20,
+    10,
+    5,
+    1
+   ],
+   "EUR": [
+    200,
+    100,
+    50,
+    20,
+    10,
+    5
+   ],
+   "GBP": [
+    50,
+    20,
+    10,
+    5
+   ],
+   "AED": [
+    1000,
+    500,
+    200,
+    100,
+    50,
+    20,
+    10,
+    5
+   ],
+   "SGD": [
+    100,
+    50,
+    10,
+    5,
+    2
+   ],
+   "THB": [
+    1000,
+    500,
+    100,
+    50,
+    20
+   ],
+   "JPY": [
+    10000,
+    5000,
+    1000
+   ]
+  },
+  "aed_note": "AED is not published by the ECB; it is derived from the fixed peg of 3.6725 AED per USD."
+ },
+ "route_airports": {
+  "India": [
+   [
+    "BOM",
+    "Mumbai"
+   ],
+   [
+    "DEL",
+    "Delhi"
+   ],
+   [
+    "BLR",
+    "Bengaluru"
+   ],
+   [
+    "HYD",
+    "Hyderabad"
+   ],
+   [
+    "MAA",
+    "Chennai"
+   ],
+   [
+    "CCU",
+    "Kolkata"
+   ],
+   [
+    "AMD",
+    "Ahmedabad"
+   ],
+   [
+    "COK",
+    "Kochi"
+   ],
+   [
+    "GAU",
+    "Guwahati"
+   ],
+   [
+    "LKO",
+    "Lucknow"
+   ],
+   [
+    "PNQ",
+    "Pune"
+   ],
+   [
+    "GOX",
+    "Goa (Mopa)"
+   ],
+   [
+    "GOI",
+    "Goa (Dabolim)"
+   ],
+   [
+    "JAI",
+    "Jaipur"
+   ]
+  ],
+  "International": [
+   [
+    "DXB",
+    "Dubai"
+   ],
+   [
+    "AUH",
+    "Abu Dhabi"
+   ],
+   [
+    "DOH",
+    "Doha"
+   ],
+   [
+    "SIN",
+    "Singapore"
+   ],
+   [
+    "BKK",
+    "Bangkok"
+   ],
+   [
+    "KUL",
+    "Kuala Lumpur"
+   ],
+   [
+    "CMB",
+    "Colombo"
+   ],
+   [
+    "MLE",
+    "Malé"
+   ],
+   [
+    "LHR",
+    "London"
+   ],
+   [
+    "FRA",
+    "Frankfurt"
+   ],
+   [
+    "CDG",
+    "Paris"
+   ],
+   [
+    "JFK",
+    "New York"
+   ],
+   [
+    "SFO",
+    "San Francisco"
+   ],
+   [
+    "SYD",
+    "Sydney"
+   ]
+  ]
+ }
+}
