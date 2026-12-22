@@ -13,7 +13,6 @@ DB = ROOT / "data" / "headwind.db"
 SEED = ROOT / "data" / "seed"
 SITE = ROOT / "site"
 MAIN = ["IndiGo", "Air India Group", "Akasa Air", "SpiceJet"]
-LATEST = ("2026-07-01", "2026-09-01")      # scorecard window: last three report months
 
 
 def recs(df):
@@ -98,6 +97,10 @@ MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 
 def main():
     con = sqlite3.connect(DB)
+    # scorecard window: the last three months that have a DGCA report (on-time numbers)
+    rep = [r[0] for r in con.execute("SELECT DISTINCT month_date FROM fact_airline_month "
+                                     "WHERE otp_pct IS NOT NULL ORDER BY month_date DESC LIMIT 3")]
+    LATEST = (rep[-1], rep[0])
     q = lambda s: pd.read_sql(s, con)
     content = json.loads((SEED / "site_content.json").read_text(encoding="utf-8"))
     if "--live-fx" in sys.argv:
@@ -177,6 +180,22 @@ def main():
     # The page is written in three parts (template.html, style.css, app.js) and joined into one file here.
     html = html.replace("/*__CSS__*/", (SITE / "style.css").read_text(encoding="utf-8").rstrip("\n"), 1)
     html = html.replace("/*__JS__*/", (SITE / "app.js").read_text(encoding="utf-8").rstrip("\n"), 1)
+    # keep the "how many reports / up to which month" wording in step with the data
+    n_rep = con.execute("SELECT COUNT(DISTINCT source_file) FROM fact_reason_month").fetchone()[0]
+    s, e = (pd.Timestamp(x) for x in LATEST)
+    same_year = s.year == e.year
+    swaps = {
+        "27 DGCA reports": f"{n_rep} DGCA reports",
+        "27 monthly reports": f"{n_rep} monthly reports",
+        "January 2023 to September 2026": f"January 2023 to {e:%B %Y}",
+        "Jan 2023 to Sep 2026": f"Jan 2023 to {e:%b %Y}",
+        "(JUL 2025 – SEP 2026)": f"(JUL 2025 – {e:%b %Y}".upper() + ")",
+        "After (Mar – Sep 2026)": f"After (Mar 2026 – {e:%b %Y})",
+        "Jul – Sep 2026 averages": (f"{s:%b} – {e:%b %Y}" if same_year else f"{s:%b %Y} – {e:%b %Y}") + " averages",
+        "Averages for July–September 2026": "Averages for " + (f"{s:%B}–{e:%B %Y}" if same_year else f"{s:%B %Y}–{e:%B %Y}"),
+    }
+    for a, b in swaps.items():
+        html = html.replace(a, b)
     data = json.dumps(D, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
     (SITE / "index.html").write_text(html.replace("__DATA__", data), encoding="utf-8")
     print(f"[site] index.html written ({len(html) // 1024} KB template + data) | "

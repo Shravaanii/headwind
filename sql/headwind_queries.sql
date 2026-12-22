@@ -40,7 +40,7 @@ SELECT month_date, airline_group, market_share_pct,
        ROUND(market_share_pct - LAG(market_share_pct) OVER (PARTITION BY airline_group ORDER BY month_date), 1) AS change_pts
 FROM v_group_month
 WHERE airline_group IN ('IndiGo', 'Air India Group', 'Akasa Air', 'SpiceJet')
-  AND month_date BETWEEN '2025-09-01' AND '2026-09-01'
+  AND month_date >= '2025-09-01'
 ORDER BY airline_group, month_date;
 
 -- ---------------------------------------------------------------------

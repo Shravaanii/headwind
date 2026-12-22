@@ -13,7 +13,21 @@ DB = ROOT / "data" / "headwind.db"
 SEED = ROOT / "data" / "seed"
 CLEAN = ROOT / "data" / "clean"
 SQL = ROOT / "sql"
-START, END = "2023-01-01", "2026-09-01"
+START = "2023-01-01"
+
+
+def latest_month():
+    """Last month any cleaned DGCA file covers, so a new report is picked up automatically."""
+    found = []
+    for f in ["dgca_pax_by_month.csv", "dgca_airline_month.csv", "dgca_airport_otp.csv", "dgca_industry_month.csv"]:
+        if (CLEAN / f).exists():
+            col = pd.read_csv(CLEAN / f, usecols=["month_date"]).month_date.dropna()
+            if len(col):
+                found.append(col.max())
+    return max(found) if found else "2026-09-01"
+
+
+END = latest_month()
 LOG = []
 
 
@@ -99,9 +113,16 @@ def main():
 
     # ---- airports
     ap = pd.read_csv(CLEAN / "dgca_airport_otp.csv")
+    ap = ap[ap.month_date.isin(months)]
+    aa = pd.read_csv(CLEAN / "dgca_airline_airport_otp.csv")
+    aa = aa[aa.month_date.isin(months)]
+    known = {r[0] for r in con.execute("SELECT airport_code FROM dim_airport")}
+    for code in sorted((set(ap.airport_code) | set(aa.airport_code)) - known):
+        con.execute("INSERT INTO dim_airport VALUES (?, ?)", (code, code))
+        say(f"[warn] new airport code {code} in a DGCA report: added with its code as the city name; "
+            f"add the city to data/seed/dim_airport.csv")
     con.executemany("INSERT INTO fact_airport_otp VALUES (?,?,?,?)", ap[["month_date", "airport_code", "otp_pct",
                                                                          "source_file"]].values.tolist())
-    aa = pd.read_csv(CLEAN / "dgca_airline_airport_otp.csv")
     aa["airline_id"] = [aid(n, "airline x airport") for n in aa.airline]
     aa = aa.drop_duplicates(["month_date", "airline_id", "airport_code"])
     con.executemany("INSERT INTO fact_airline_airport_otp VALUES (?,?,?,?,?)",
