@@ -1,0 +1,44 @@
+# Downloads any new DGCA monthly report, rebuilds the database and the website, and commits the result.
+# Runs every Monday, because DGCA's publishing date varies (the Sep 2026 report appeared on 28 Oct).
+# If there's no new report, nothing important changes. It can also be started by hand from the Actions tab ("Run workflow").
+name: Monthly data refresh
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"       # 06:17 UTC (11:47 IST) every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install libraries
+        run: pip install -r requirements.txt
+      - name: Download new DGCA reports
+        run: python src/fetch_dgca.py
+      - name: Parse PDFs, rebuild database, run QA checks
+        run: |
+          python src/parse_dgca.py
+          python src/load_all.py
+      - name: Recompute airspace detour model
+        run: python src/airspace.py
+      - name: Write the monthly brief
+        run: python src/monthly_brief.py
+      - name: Rebuild website (with fresh exchange rates)
+        run: |
+          python src/build_site.py --live-fx
+          cp site/index.html index.html
+      - name: Commit changes
+        run: |
+          git config user.name "headwind-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data site docs index.html
+          git diff --cached --quiet || git commit -m "Monthly refresh: new DGCA data"
+          git push
