@@ -257,3 +257,11 @@ month_date,airline,source_file,cancellation_rate_pct,complaints,complaints_per_1
 2026-09-01,Star Air,2026-09.pdf,0.95,21,2.7,
 2026-09-01,Indigo,2026-09.pdf,0.41,793,1.0,91.1
 2026-09-01,Akasa Air,2026-09.pdf,0.05,172,2.6,90.8
+2026-10-01,Spice Jet,2026-10.pdf,18.0,89,6.4,19.3
+2026-10-01,Indiaone Air,2026-10.pdf,6.99,0,0.0,
+2026-10-01,Alliance Air,2026-10.pdf,4.01,496,109.1,56.7
+2026-10-01,Star Air,2026-10.pdf,1.89,20,2.7,
+2026-10-01,Fly91,2026-10.pdf,1.41,25,3.3,
+2026-10-01,Air India Group,2026-10.pdf,0.75,1224,3.8,82.3
+2026-10-01,Indigo,2026-10.pdf,0.4,682,0.8,86.5
+2026-10-01,Akasa Air,2026-10.pdf,0.13,173,1.9,85.9

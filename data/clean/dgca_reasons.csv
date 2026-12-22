@@ -620,3 +620,26 @@ month_date,reason_type,reason,share_pct,source_file
 2026-09-01,delay,Ramp,1.0,2026-09.pdf
 2026-09-01,delay,Tech,6.0,2026-09.pdf
 2026-09-01,delay,Ops,7.0,2026-09.pdf
+2026-10-01,cancellation,Misc,26.2,2026-10.pdf
+2026-10-01,cancellation,Technical,30.9,2026-10.pdf
+2026-10-01,cancellation,Commercial,4.8,2026-10.pdf
+2026-10-01,cancellation,Weather,23.8,2026-10.pdf
+2026-10-01,cancellation,Operational,14.2,2026-10.pdf
+2026-10-01,complaint,Catering,0.7,2026-10.pdf
+2026-10-01,complaint,Disability,0.5,2026-10.pdf
+2026-10-01,complaint,Flight Problem,27.5,2026-10.pdf
+2026-10-01,complaint,Staff Behaviour,1.2,2026-10.pdf
+2026-10-01,complaint,Fare,0.4,2026-10.pdf
+2026-10-01,complaint,Refund,21.8,2026-10.pdf
+2026-10-01,complaint,Others,19.9,2026-10.pdf
+2026-10-01,complaint,Baggage,21.9,2026-10.pdf
+2026-10-01,complaint,Customer Service,6.1,2026-10.pdf
+2026-10-01,delay,Airport,4.0,2026-10.pdf
+2026-10-01,delay,Wx,2.0,2026-10.pdf
+2026-10-01,delay,ATC,9.0,2026-10.pdf
+2026-10-01,delay,Misc,2.0,2026-10.pdf
+2026-10-01,delay,Pax,3.0,2026-10.pdf
+2026-10-01,delay,Reactionary,69.0,2026-10.pdf
+2026-10-01,delay,Ramp,1.0,2026-10.pdf
+2026-10-01,delay,Tech,4.0,2026-10.pdf
+2026-10-01,delay,Ops,6.0,2026-10.pdf
